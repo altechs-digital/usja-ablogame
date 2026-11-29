@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Blog — Témoignages et articles | USJA</title>
+<meta name="description" content="Témoignages et articles des médecins intervenant au Togo pour le compte de l'USJA." />
+<link rel="icon" type="image/png" href="assets/images/logo-usja.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ============ EN-TÊTE ============ -->
+<header class="site-header is-scrolled" id="siteHeader">
+  <div class="container site-header__inner">
+    <a href="index.html#accueil" class="brand">
+      <img src="assets/images/logo-usja.png" alt="Logo USJA" class="brand__logo" />
+      <span class="brand__name">
+        <strong>USJA</strong>
+        <span>Ablogamé · Lomé</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="siteNav">
+      <a href="index.html#apropos" class="nav-link">À propos</a>
+      <a href="index.html#actions" class="nav-link">Nos actions</a>
+      <a href="blog.html" class="nav-link" aria-current="page">Blog</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+      <a href="index.html#adherer" class="btn btn-primary btn-sm nav-cta">Adhérer</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="section blog-intro">
+  <div class="container">
+    <div class="section-head section-head--center">
+      <div class="eyebrow" style="justify-content:center">Blog</div>
+      <h1>Paroles de médecins</h1>
+      <p class="lede">
+        Témoignages et articles des médecins intervenant au Togo pour le compte
+        de l'USJA.
+      </p>
+    </div>
+
+    <!-- Les articles se placent ici, du plus récent au plus ancien (modèle dans le README). -->
+    <div class="blog-list">
+      <p class="blog-empty">Les premiers témoignages arrivent bientôt.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container blog-contribute">
+    <h2>Vous êtes médecin et vous intervenez avec nous ?</h2>
+    <p>Partagez votre expérience. L'association relit chaque texte avant sa mise en ligne.</p>
+    <ul>
+      <li>Votre texte, avec votre nom, votre spécialité et la date de l'intervention.</li>
+      <li>Des photos, seulement si les personnes visibles (ou les parents, pour un enfant) ont donné leur accord.</li>
+      <li>Aucune information permettant d'identifier un patient : ni nom, ni visage, ni dossier, ni détail reconnaissable.</li>
+    </ul>
+    <p>
+      Transmettez votre texte à un membre du bureau, ou contactez l'association via
+      <a href="https://www.tiktok.com/@agbozokossivi" target="_blank" rel="noopener">TikTok</a>.
+    </p>
+  </div>
+</section>
+</main>
+
+<!-- ============ PIED DE PAGE ============ -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="footer-brand">
+        <a href="index.html#accueil" class="brand">
+          <img src="assets/images/logo-usja.png" alt="Logo USJA" class="brand__logo" />
+          <span class="brand__name">
+            <strong>USJA</strong>
+            <span>Ablogamé · Lomé</span>
+          </span>
+        </a>
+        <p>Union Sacrée des Jeunes d'Ablogamé — association de jeunes du quartier, engagée auprès des enfants et des plus démunis.</p>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Association</h5>
+          <ul>
+            <li><a href="index.html#apropos">À propos</a></li>
+            <li><a href="index.html#actions">Nos actions</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Ressources</h5>
+          <ul>
+            <li><a href="index.html#adherer">Adhérer</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Suivre l'USJA</h5>
+          <ul>
+            <li><a href="https://www.tiktok.com/@agbozokossivi" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span>© <span id="year"></span> Union Sacrée des Jeunes d'Ablogamé — Quartier d'Ablogamé, Lomé, Togo</span>
+      <span>Site associatif non lucratif</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
