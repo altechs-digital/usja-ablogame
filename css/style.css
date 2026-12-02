@@ -1159,3 +1159,16 @@ p {
 .blog-contribute { max-width: 760px; }
 .blog-contribute ul { list-style: disc; padding-left: 20px; margin: 16px 0; }
 .blog-contribute a { text-decoration: underline; }
+
+/* Blog : article avec galerie */
+.blog-list { max-width: 1100px; }
+.blog-post--gallery .actions-grid { margin: 24px 0 32px; }
+.blog-post--gallery .gallery-title { margin: 8px 0 16px; }
+.video-grid--portrait { max-width: 560px; grid-template-columns: repeat(2, 1fr); margin: 0 auto 24px; }
+.video-grid--landscape { max-width: none; grid-template-columns: repeat(2, 1fr); margin-bottom: 0; }
+.video-card--l { aspect-ratio: 16 / 9; }
+@media (max-width: 720px) {
+  .blog-post { padding: 20px; }
+  .video-grid--portrait, .video-grid--landscape { grid-template-columns: 1fr; max-width: 360px; }
+  .video-grid--landscape { max-width: none; }
+}
